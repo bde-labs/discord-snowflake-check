@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "discord-snowflake-check"
+version = "0.1.0"
+description = "Check one saved Discord snowflake and report its four fields."
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["discord", "snowflake", "uint64", "identifier", "offline", "validator"]
+
+[project.scripts]
+discord-snowflake-check = "discord_snowflake_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/discord-snowflake-check"
+Issues = "https://github.com/bde-labs/discord-snowflake-check/issues"
+
+[tool.setuptools]
+packages = ["discord_snowflake_check"]
